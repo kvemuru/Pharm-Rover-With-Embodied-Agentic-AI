@@ -487,7 +487,7 @@ This overwrites `vision/patients_medicines.csv`. Edit the `ROWS` list in
 ## Acknowledgements
 
 Developed for **EN.665.715 — Embodied Agentic AI for Robotic Control**, Johns
-Hopkins University.
+Hopkins University. Generative AI is used in the form of OpenCode 1.18.35 to review concepts, definitions, plan algorithm code development, and generate diagrams. 
 
 Built with [ROS 2](https://docs.ros.org/en/humble/),
 [ROSA](https://github.com/jpl-robotics/rosa), and
