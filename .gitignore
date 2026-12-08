@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Depth model cache
+hf_cache/
