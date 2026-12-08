@@ -1,0 +1,11 @@
+time,target,true_m,target_found,target_raw_m,target_m,target_size_m,bearing_deg,ahead_raw_m,ahead_m,left_m,right_m,scale,power,model,seconds,image,depth_image,error
+2026-11-08 02:50:21,red ball,0.4,True,1.296,0.361,1.737,-4.4,3.0,1.311,1.516,1.562,0.2421,1.5379,small (364 px),0.62,depth/results/images/20261108_025021_317fab.jpg,depth/results/images/20261108_025021_317fab_depth.jpg,
+2026-11-08 02:52:55,red ball,0.4,True,1.036,0.256,1.548,-4.6,3.14,1.407,1.568,1.714,0.2421,1.5379,small (364 px),0.55,depth/results/images/20261108_025255_aff225.jpg,depth/results/images/20261108_025255_aff225_depth.jpg,
+2026-11-08 02:54:09,red ball,0.4,True,1.047,0.26,1.726,-4.6,3.207,1.453,1.884,1.764,0.2421,1.5379,small (364 px),0.59,depth/results/images/20261108_025409_21732e.jpg,depth/results/images/20261108_025409_21732e_depth.jpg,
+2026-11-08 02:59:02,red ball,0.4,True,1.209,0.324,1.772,-4.3,3.407,1.595,2.63,1.916,0.2421,1.5379,small (364 px),0.5,depth/results/images/20261108_025902_e564f9.jpg,depth/results/images/20261108_025902_e564f9_depth.jpg,
+2026-11-08 03:00:06,red ball,0.4,True,0.942,0.221,1.432,-4.4,3.159,1.42,2.111,1.698,0.2421,1.5379,small (364 px),0.58,depth/results/images/20261108_030006_e9ce00.jpg,depth/results/images/20261108_030006_e9ce00_depth.jpg,
+2026-11-08 03:01:17,red ball,0.4,True,0.912,0.21,1.757,-4.5,3.001,1.312,1.66,1.617,0.2421,1.5379,small (364 px),0.53,depth/results/images/20261108_030117_566903.jpg,depth/results/images/20261108_030117_566903_depth.jpg,
+2026-11-08 03:02:13,red ball,0.4,True,0.997,0.241,1.642,-4.3,3.132,1.401,1.596,1.719,0.2421,1.5379,small (364 px),0.51,depth/results/images/20261108_030213_664fed.jpg,depth/results/images/20261108_030213_664fed_depth.jpg,
+2026-11-08 03:03:08,red ball,0.4,True,1.045,0.259,1.462,-4.3,3.277,1.502,2.017,1.819,0.2421,1.5379,small (364 px),0.51,depth/results/images/20261108_030308_81af23.jpg,depth/results/images/20261108_030308_81af23_depth.jpg,
+2026-11-08 03:04:56,red ball,0.4,True,1.077,0.271,1.77,-4.5,3.027,1.33,1.475,1.66,0.2421,1.5379,small (364 px),0.5,depth/results/images/20261108_030455_f61b5c.jpg,depth/results/images/20261108_030455_f61b5c_depth.jpg,
+2026-11-08 03:06:47,red ball,0.4,True,1.033,0.254,1.446,-4.4,2.971,1.292,1.61,1.626,0.2421,1.5379,small (364 px),0.52,depth/results/images/20261108_030647_04548c.jpg,depth/results/images/20261108_030647_04548c_depth.jpg,

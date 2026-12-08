@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L7,3 z" fill="#334155"/></marker></defs>
+<rect x="0" y="0" width="1600" height="980" rx="0" fill="#ffffff" stroke="None" stroke-width="0" />
+<text x="60" y="42" font-family="Times New Roman, serif" font-size="24" fill="#111827" text-anchor="start" font-weight="700"><tspan x="60" dy="0">Layered ROS 2 workflow for the pharmacy shelf-check rover</tspan></text>
+<text x="60" y="63" font-family="Times New Roman, serif" font-size="14" fill="#4b5563" text-anchor="start" font-weight="400" font-style="italic"><tspan x="60" dy="0">Solid blocks are running ROS 2 nodes/topics; dashed blocks are external or optional components.</tspan></text>
+<line x1="40" y1="80" x2="1560" y2="80" stroke="#9fb3c8" stroke-width="1"/>
+<rect x="30" y="110" width="150" height="118" rx="3" fill="#e8eef5" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="105" y="172" font-family="Arial, sans-serif" font-size="13.5" fill="#1f4e79" text-anchor="middle" font-weight="700"><tspan x="105" dy="0">1  Mission</tspan></text>
+<rect x="200" y="110" width="1280" height="118" rx="3" fill="#ffffff" stroke="#d9e2ec" stroke-width="1.0" />
+<rect x="30" y="238" width="150" height="118" rx="3" fill="#e8eef5" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="105" y="300" font-family="Arial, sans-serif" font-size="13.5" fill="#1f4e79" text-anchor="middle" font-weight="700"><tspan x="105" dy="0">2  Decision</tspan></text>
+<rect x="200" y="238" width="1280" height="118" rx="3" fill="#fafbfc" stroke="#d9e2ec" stroke-width="1.0" />
+<rect x="30" y="366" width="150" height="118" rx="3" fill="#e8eef5" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="105" y="428" font-family="Arial, sans-serif" font-size="13.5" fill="#1f4e79" text-anchor="middle" font-weight="700"><tspan x="105" dy="0">3  Perception</tspan></text>
+<rect x="200" y="366" width="1280" height="118" rx="3" fill="#ffffff" stroke="#d9e2ec" stroke-width="1.0" />
+<rect x="30" y="494" width="150" height="118" rx="3" fill="#e8eef5" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="105" y="556" font-family="Arial, sans-serif" font-size="13.5" fill="#1f4e79" text-anchor="middle" font-weight="700"><tspan x="105" dy="0">4  State estimation</tspan></text>
+<rect x="200" y="494" width="1280" height="118" rx="3" fill="#fafbfc" stroke="#d9e2ec" stroke-width="1.0" />
+<rect x="30" y="622" width="150" height="118" rx="3" fill="#e8eef5" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="105" y="684" font-family="Arial, sans-serif" font-size="13.5" fill="#1f4e79" text-anchor="middle" font-weight="700"><tspan x="105" dy="0">5  Control</tspan></text>
+<rect x="200" y="622" width="1280" height="118" rx="3" fill="#ffffff" stroke="#d9e2ec" stroke-width="1.0" />
+<rect x="30" y="750" width="150" height="118" rx="3" fill="#e8eef5" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="105" y="812" font-family="Arial, sans-serif" font-size="13.5" fill="#1f4e79" text-anchor="middle" font-weight="700"><tspan x="105" dy="0">6  Hardware</tspan></text>
+<rect x="200" y="750" width="1280" height="118" rx="3" fill="#fafbfc" stroke="#d9e2ec" stroke-width="1.0" />
+<rect x="1500" y="110" width="70" height="758" rx="3" fill="#eaf3fb" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="1535" y="489" transform="rotate(-90 1535 489)" font-family="Times New Roman, serif" font-size="14" fill="#1f4e79" text-anchor="middle" font-weight="700">ROS 2 / DDS middleware</text>
+<line x1="1480" y1="169" x2="1500" y2="169" stroke="#1f4e79" stroke-width="1.0"/>
+<circle cx="1500" cy="169" r="3" fill="#1f4e79"/>
+<line x1="1480" y1="297" x2="1500" y2="297" stroke="#1f4e79" stroke-width="1.0"/>
+<circle cx="1500" cy="297" r="3" fill="#1f4e79"/>
+<line x1="1480" y1="425" x2="1500" y2="425" stroke="#1f4e79" stroke-width="1.0"/>
+<circle cx="1500" cy="425" r="3" fill="#1f4e79"/>
+<line x1="1480" y1="553" x2="1500" y2="553" stroke="#1f4e79" stroke-width="1.0"/>
+<circle cx="1500" cy="553" r="3" fill="#1f4e79"/>
+<line x1="1480" y1="681" x2="1500" y2="681" stroke="#1f4e79" stroke-width="1.0"/>
+<circle cx="1500" cy="681" r="3" fill="#1f4e79"/>
+<line x1="1480" y1="809" x2="1500" y2="809" stroke="#1f4e79" stroke-width="1.0"/>
+<circle cx="1500" cy="809" r="3" fill="#1f4e79"/>
+<rect x="230" y="142" width="230" height="60" rx="3" fill="#f8fafc" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="345.0" y="170.0" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="345.0" dy="0">Operator request</tspan></text>
+<rect x="520" y="142" width="260" height="60" rx="3" fill="#f8fafc" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="650.0" y="178.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="650.0" dy="0">Patient CSV + verify</tspan><tspan x="650.0" dy="17.5">name, DOB, medicine list</tspan></text>
+<rect x="840" y="142" width="280" height="60" rx="3" fill="#f8fafc" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="980.0" y="178.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="980.0" dy="0">Visitor + supervisor</tspan><tspan x="980.0" dy="17.5">approval gate</tspan></text>
+<rect x="1180" y="142" width="260" height="60" rx="3" fill="#f8fafc" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="1310.0" y="178.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="1310.0" dy="0">Assigned medicines</tspan><tspan x="1310.0" dy="17.5">names + sticker colors</tspan></text>
+<path d="M460,172 L520,172" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M780,172 L840,172" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1120,172 L1180,172" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="230" y="270" width="300" height="66" rx="3" fill="#f3f7fb" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="380.0" y="309.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="380.0" dy="0">medicine_status.py</tspan><tspan x="380.0" dy="17.5">deterministic controller</tspan></text>
+<rect x="590" y="270" width="300" height="66" rx="3" fill="#faf5ff" stroke="#8b5cf6" stroke-width="1.0" stroke-dasharray="5 4" />
+<text x="740.0" y="309.75" font-family="Arial, sans-serif" font-size="14.5" fill="#6d28d9" text-anchor="middle" font-weight="600"><tspan x="740.0" dy="0">ROSA + llama3.2</tspan><tspan x="740.0" dy="17.5">optional planner</tspan></text>
+<rect x="950" y="270" width="490" height="66" rx="3" fill="#f8fafc" stroke="#9fb3c8" stroke-width="1.0" />
+<rect x="958" y="280" width="74" height="46" rx="3" fill="#ffffff" stroke="#b8c4d0" stroke-width="0.9" />
+<text x="995" y="297" font-family="Arial, sans-serif" font-size="12" fill="#1f4e79" text-anchor="middle" font-weight="700"><tspan x="995" dy="0">1</tspan></text>
+<text x="995" y="316" font-family="Arial, sans-serif" font-size="10.8" fill="#1f2937" text-anchor="middle" font-weight="600"><tspan x="995" dy="0">VERIFY</tspan></text>
+<rect x="1038" y="280" width="74" height="46" rx="3" fill="#ffffff" stroke="#b8c4d0" stroke-width="0.9" />
+<text x="1075" y="297" font-family="Arial, sans-serif" font-size="12" fill="#1f4e79" text-anchor="middle" font-weight="700"><tspan x="1075" dy="0">2</tspan></text>
+<text x="1075" y="316" font-family="Arial, sans-serif" font-size="10.8" fill="#1f2937" text-anchor="middle" font-weight="600"><tspan x="1075" dy="0">APPROVE</tspan></text>
+<rect x="1118" y="280" width="74" height="46" rx="3" fill="#ffffff" stroke="#b8c4d0" stroke-width="0.9" />
+<text x="1155" y="297" font-family="Arial, sans-serif" font-size="12" fill="#1f4e79" text-anchor="middle" font-weight="700"><tspan x="1155" dy="0">3</tspan></text>
+<text x="1155" y="316" font-family="Arial, sans-serif" font-size="10.8" fill="#1f2937" text-anchor="middle" font-weight="600"><tspan x="1155" dy="0">FACE</tspan></text>
+<rect x="1198" y="280" width="74" height="46" rx="3" fill="#ffffff" stroke="#b8c4d0" stroke-width="0.9" />
+<text x="1235" y="297" font-family="Arial, sans-serif" font-size="12" fill="#1f4e79" text-anchor="middle" font-weight="700"><tspan x="1235" dy="0">4</tspan></text>
+<text x="1235" y="316" font-family="Arial, sans-serif" font-size="10.8" fill="#1f2937" text-anchor="middle" font-weight="600"><tspan x="1235" dy="0">APPROACH</tspan></text>
+<rect x="1278" y="280" width="74" height="46" rx="3" fill="#ffffff" stroke="#b8c4d0" stroke-width="0.9" />
+<text x="1315" y="297" font-family="Arial, sans-serif" font-size="12" fill="#1f4e79" text-anchor="middle" font-weight="700"><tspan x="1315" dy="0">5</tspan></text>
+<text x="1315" y="316" font-family="Arial, sans-serif" font-size="10.8" fill="#1f2937" text-anchor="middle" font-weight="600"><tspan x="1315" dy="0">CONFIRM</tspan></text>
+<rect x="1358" y="280" width="74" height="46" rx="3" fill="#ffffff" stroke="#b8c4d0" stroke-width="0.9" />
+<text x="1395" y="297" font-family="Arial, sans-serif" font-size="12" fill="#1f4e79" text-anchor="middle" font-weight="700"><tspan x="1395" dy="0">6</tspan></text>
+<text x="1395" y="316" font-family="Arial, sans-serif" font-size="10.8" fill="#1f2937" text-anchor="middle" font-weight="600"><tspan x="1395" dy="0">RETURN</tspan></text>
+<path d="M345,202 L345,270" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M740,202 L740,270" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M1310,202 L1310,270" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M530,303 L590,303" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M890,303 L950,303" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="230" y="397" width="220" height="66" rx="3" fill="#ffffff" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="340.0" y="436.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="340.0" dy="0">ESP32-CAM</tspan><tspan x="340.0" dy="17.5">HTTP JPEG /capture</tspan></text>
+<rect x="520" y="397" width="220" height="66" rx="3" fill="#ffffff" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="630.0" y="436.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="630.0" dy="0">camera_node</tspan><tspan x="630.0" dy="17.5">compressed image</tspan></text>
+<rect x="810" y="397" width="250" height="66" rx="3" fill="#ffffff" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="935.0" y="436.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="935.0" dy="0">vision_node</tspan><tspan x="935.0" dy="17.5">Ollama gemma4</tspan></text>
+<rect x="1130" y="397" width="310" height="66" rx="3" fill="#ffffff" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="1285.0" y="436.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="1285.0" dy="0">vision_tools</tspan><tspan x="1285.0" dy="17.5">/vision/ask  →  /vision/result</tspan></text>
+<path d="M450,430 L520,430" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="389.2" y="407" width="191.60000000000002" height="20" rx="2" fill="#ffffff" stroke="#d9e2ec" stroke-width="0.7" />
+<text x="485" y="421" font-family="Arial, sans-serif" font-size="11.2" fill="#334155" text-anchor="middle" font-weight="400"><tspan x="485" dy="0">/camera/image/compressed</tspan></text>
+<path d="M740,430 L810,430" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="727.3" y="407" width="95.4" height="20" rx="2" fill="#ffffff" stroke="#d9e2ec" stroke-width="0.7" />
+<text x="775" y="421" font-family="Arial, sans-serif" font-size="11.2" fill="#334155" text-anchor="middle" font-weight="400"><tspan x="775" dy="0">/vision/ask</tspan></text>
+<path d="M1060,430 L1130,430" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1036.2" y="407" width="117.60000000000001" height="20" rx="2" fill="#ffffff" stroke="#d9e2ec" stroke-width="0.7" />
+<text x="1095" y="421" font-family="Arial, sans-serif" font-size="11.2" fill="#334155" text-anchor="middle" font-weight="400"><tspan x="1095" dy="0">/vision/result</tspan></text>
+<path d="M1018,336 L1018,397" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M1290,336 L1290,397" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="230" y="525" width="220" height="66" rx="3" fill="#ffffff" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="340.0" y="564.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="340.0" dy="0">Wheel encoders</tspan><tspan x="340.0" dy="17.5">/pico/wheel_ticks</tspan></text>
+<rect x="520" y="525" width="220" height="66" rx="3" fill="#ffffff" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="630.0" y="564.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="630.0" dy="0">BNO055 IMU</tspan><tspan x="630.0" dy="17.5">/pico/imu/data</tspan></text>
+<rect x="810" y="525" width="250" height="66" rx="3" fill="#ffffff" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="935.0" y="564.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="935.0" dy="0">EKF</tspan><tspan x="935.0" dy="17.5">robot_localization</tspan></text>
+<rect x="1130" y="525" width="310" height="66" rx="3" fill="#ffffff" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="1285.0" y="564.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="1285.0" dy="0">Pose feedback</tspan><tspan x="1285.0" dy="17.5">/odometry/filtered</tspan></text>
+<path d="M340,591 L340,607 L835,607 L835,591" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M630,591 L630,603 L960,603 L960,591" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1060,558 L1130,558" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1047.3" y="535" width="95.4" height="20" rx="2" fill="#ffffff" stroke="#d9e2ec" stroke-width="0.7" />
+<text x="1095" y="549" font-family="Arial, sans-serif" font-size="11.2" fill="#334155" text-anchor="middle" font-weight="400"><tspan x="1095" dy="0">/wheel/odom</tspan></text>
+<path d="M1290,525 L1290,463" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="230" y="653" width="300" height="66" rx="3" fill="#ffffff" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="380.0" y="692.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="380.0" dy="0">odom_tools / Mover</tspan><tspan x="380.0" dy="17.5">bounded turn + straight</tspan></text>
+<rect x="590" y="653" width="260" height="66" rx="3" fill="#ffffff" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="720.0" y="692.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="720.0" dy="0">ROS 2 command topic</tspan><tspan x="720.0" dy="17.5">/pico/cmd_vel</tspan></text>
+<rect x="910" y="653" width="260" height="66" rx="3" fill="#ffffff" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="1040.0" y="692.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="1040.0" dy="0">Pico 2 W micro-ROS</tspan><tspan x="1040.0" dy="17.5">UDP 8888</tspan></text>
+<rect x="1230" y="653" width="210" height="66" rx="3" fill="#ffffff" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="1335.0" y="692.75" font-family="Arial, sans-serif" font-size="14.5" fill="#1f4e79" text-anchor="middle" font-weight="600"><tspan x="1335.0" dy="0">TB6612</tspan><tspan x="1335.0" dy="17.5">DC motors</tspan></text>
+<path d="M530,686 L590,686" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M850,686 L910,686" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1170,686 L1230,686" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M380,653 L380,591" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M1290,719 L1290,781" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="230" y="781" width="220" height="66" rx="3" fill="#f8fafc" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="340.0" y="820.75" font-family="Arial, sans-serif" font-size="14.5" fill="#374151" text-anchor="middle" font-weight="600"><tspan x="340.0" dy="0">Camera module</tspan><tspan x="340.0" dy="17.5">JPEG frames</tspan></text>
+<rect x="520" y="781" width="220" height="66" rx="3" fill="#f8fafc" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="630.0" y="820.75" font-family="Arial, sans-serif" font-size="14.5" fill="#374151" text-anchor="middle" font-weight="600"><tspan x="630.0" dy="0">Quadrature encoders</tspan><tspan x="630.0" dy="17.5">left + right</tspan></text>
+<rect x="810" y="781" width="250" height="66" rx="3" fill="#f8fafc" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="935.0" y="820.75" font-family="Arial, sans-serif" font-size="14.5" fill="#374151" text-anchor="middle" font-weight="600"><tspan x="935.0" dy="0">BNO055</tspan><tspan x="935.0" dy="17.5">9-DOF orientation</tspan></text>
+<rect x="1130" y="781" width="310" height="66" rx="3" fill="#f8fafc" stroke="#9fb3c8" stroke-width="1.0" />
+<text x="1285.0" y="820.75" font-family="Arial, sans-serif" font-size="14.5" fill="#374151" text-anchor="middle" font-weight="600"><tspan x="1285.0" dy="0">Motor driver + wheels</tspan><tspan x="1285.0" dy="17.5">power stage</tspan></text>
+<path d="M340,781 L340,463" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M630,781 L630,591" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M935,781 L935,591" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M1290,781 L1290,719" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="60" y="897" width="1480" height="58" rx="3" fill="#ffffff" stroke="#d9e2ec" stroke-width="1.0" />
+<text x="80" y="918" font-family="Times New Roman, serif" font-size="12.5" fill="#374151" text-anchor="start" font-weight="400"><tspan x="80" dy="0">Fig. 1. ROS 2-based layered workflow for pharmacy shelf checking. The deterministic controller and the optional ROSA / llama3.2 planner invoke the same safety-coded tools; ROS 2 carries sensing, state estimation, and motor commands between layers.</tspan></text>
+<text x="80" y="942" font-family="Times New Roman, serif" font-size="12" fill="#4b5563" text-anchor="start" font-weight="400"><tspan x="80" dy="0">Workflow: verify patient → approve visit → face shelf → bounded approach → confirm sticker colors → return → report. No medication is dispensed.</tspan></text>
+</svg>

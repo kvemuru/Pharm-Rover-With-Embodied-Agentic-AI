@@ -1,0 +1,6 @@
+#pragma once
+
+#define WIFI_SSID "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
+#define ROS_AGENT_IP "192.168.1.100"
+#define ROS_AGENT_PORT 8888

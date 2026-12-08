@@ -1,0 +1,28 @@
+time,target,true_m,target_found,target_raw_m,target_m,target_size_m,bearing_deg,ahead_raw_m,ahead_m,left_m,right_m,scale,power,model,seconds,image,depth_image,error
+2026-11-06 04:07:18,red ball,0.5,,,,,,,,,,,,small (364 px),,,,No new camera photo. Is the camera node running?
+2026-11-06 04:08:30,red ball,0.5,False,,,,,3.639,3.639,4.128,4.097,1.0,1.0,small (364 px),0.86,depth/results/images/20261106_040830_235c5d.jpg,depth/results/images/20261106_040830_235c5d_depth.jpg,
+2026-11-06 04:12:55,red ball,0.5,,,,,,,,,,,,small (364 px),,,,No new camera photo. Is the camera node running?
+2026-11-06 04:30:59,red ball,1.664,False,,,,,3.639,3.639,4.128,4.097,1.0,1.0,small (364 px),0.68,depth/results/images/20261106_043059_b6fe77.jpg,depth/results/images/20261106_043059_b6fe77_depth.jpg,
+2026-11-06 04:46:46,red ball,0.5,,,,,,,,,,,,small (364 px),,,,No new camera photo. Is the camera node running?
+2026-11-06 05:03:05,red ball,0.5,False,,,,,2.722,2.722,2.45,3.039,1.0,1.0,small (364 px),0.43,depth/results/images/20261106_050305_c940ba.jpg,depth/results/images/20261106_050305_c940ba_depth.jpg,
+2026-11-06 05:03:40,red ball,0.54,False,,,,,2.705,2.705,2.429,3.037,1.0,1.0,small (364 px),0.35,depth/results/images/20261106_050340_d1efa8.jpg,depth/results/images/20261106_050340_d1efa8_depth.jpg,
+2026-11-06 05:13:29,red ball,0.37,False,,,,,2.794,2.794,2.518,3.11,1.0,1.0,small (364 px),0.39,depth/results/images/20261106_051329_5c7056.jpg,depth/results/images/20261106_051329_5c7056_depth.jpg,
+2026-11-06 05:14:18,red ball,0.72,False,,,,,2.791,2.791,2.493,3.109,1.0,1.0,small (364 px),0.39,depth/results/images/20261106_051418_37bca8.jpg,depth/results/images/20261106_051418_37bca8_depth.jpg,
+2026-11-06 05:16:01,red ball,0.94,False,,,,,3.887,3.887,7.281,4.056,1.0,1.0,small (364 px),0.37,depth/results/images/20261106_051601_04506e.jpg,depth/results/images/20261106_051601_04506e_depth.jpg,
+2026-11-06 05:16:48,red ball,1.3,False,,,,,4.198,4.198,7.235,3.966,1.0,1.0,small (364 px),0.35,depth/results/images/20261106_051648_4bacca.jpg,depth/results/images/20261106_051648_4bacca_depth.jpg,
+2026-11-06 05:17:50,red ball,1.86,False,,,,,4.198,4.198,7.165,4.021,1.0,1.0,small (364 px),0.36,depth/results/images/20261106_051750_c5fc87.jpg,depth/results/images/20261106_051750_c5fc87_depth.jpg,
+2026-11-06 05:18:52,red ball,2.05,False,,,,,4.064,4.064,8.615,4.558,1.0,1.0,small (364 px),0.36,depth/results/images/20261106_051852_3bfb06.jpg,depth/results/images/20261106_051852_3bfb06_depth.jpg,
+2026-11-07 22:26:36,,,,,,,,,,,,,,small (364 px),,,,No new camera photo. Is the camera node running?
+2026-11-07 22:31:53,,,,,,,,3.639,3.639,4.128,4.097,1.0,1.0,small (364 px),0.59,depth/results/images/20261107_223153_5163ea.jpg,depth/results/images/20261107_223153_5163ea_depth.jpg,
+2026-11-07 22:32:23,red ball,,False,,,,,3.639,3.639,4.128,4.097,1.0,1.0,small (364 px),0.61,depth/results/images/20261107_223223_21ab91.jpg,depth/results/images/20261107_223223_21ab91_depth.jpg,
+2026-11-07 22:39:19,red ball,0.58,False,,,,,2.67,2.67,2.473,2.841,1.0,1.0,small (364 px),0.6,depth/results/images/20261107_223919_6d7732.jpg,depth/results/images/20261107_223919_6d7732_depth.jpg,
+2026-11-07 23:07:32,red ball,,False,,,,,2.635,2.635,2.438,2.797,1.0,1.0,small (364 px),0.53,depth/results/images/20261107_230732_66d400.jpg,depth/results/images/20261107_230732_66d400_depth.jpg,
+2026-11-07 23:13:07,red ball,0.4,True,1.405,1.405,1.572,-4.7,3.79,3.79,9.117,3.336,1.0,1.0,small (364 px),0.5,depth/results/images/20261107_231307_eadda3.jpg,depth/results/images/20261107_231307_eadda3_depth.jpg,
+2026-11-07 23:13:48,red ball,0.5,True,1.483,1.483,1.809,-3.5,3.864,3.864,9.102,3.409,1.0,1.0,small (364 px),0.51,depth/results/images/20261107_231348_2cf6c2.jpg,depth/results/images/20261107_231348_2cf6c2_depth.jpg,
+2026-11-07 23:14:27,red ball,0.75,True,2.234,2.234,1.231,-5.4,4.22,4.22,9.102,3.806,1.0,1.0,small (364 px),0.5,depth/results/images/20261107_231427_82317a.jpg,depth/results/images/20261107_231427_82317a_depth.jpg,
+2026-11-07 23:15:19,red ball,1.0,,,,,,,,,,,,small (364 px),,,,No new camera photo. Is the camera node running?
+2026-11-07 23:15:25,red ball,1.0,True,2.633,2.633,1.643,-1.6,4.146,4.146,9.292,4.094,1.0,1.0,small (364 px),0.61,depth/results/images/20261107_231525_fcf39e.jpg,depth/results/images/20261107_231525_fcf39e_depth.jpg,
+2026-11-07 23:16:17,red ball,1.25,True,3.131,3.131,2.201,3.7,4.308,4.308,9.107,4.467,1.0,1.0,small (364 px),0.6,depth/results/images/20261107_231617_2c72ca.jpg,depth/results/images/20261107_231617_2c72ca_depth.jpg,
+2026-11-07 23:16:57,red ball,1.5,True,3.324,3.324,2.372,0.4,4.369,4.369,9.107,4.316,1.0,1.0,small (364 px),0.47,depth/results/images/20261107_231657_f4d0d6.jpg,depth/results/images/20261107_231657_f4d0d6_depth.jpg,
+2026-11-07 23:17:39,red ball,1.75,True,3.406,3.406,3.115,0.7,4.383,4.383,9.081,4.31,1.0,1.0,small (364 px),0.51,depth/results/images/20261107_231739_bef72c.jpg,depth/results/images/20261107_231739_bef72c_depth.jpg,
+2026-11-07 23:18:33,red ball,2.0,True,3.651,3.651,3.334,4.2,4.203,4.203,9.047,3.979,1.0,1.0,small (364 px),0.51,depth/results/images/20261107_231833_4f6d59.jpg,depth/results/images/20261107_231833_4f6d59_depth.jpg,

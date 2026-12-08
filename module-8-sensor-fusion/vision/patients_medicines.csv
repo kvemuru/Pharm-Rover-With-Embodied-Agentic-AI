@@ -1,0 +1,11 @@
+patient_id,first_name,last_name,dob,medicine_name,medicine_code,sticker_color,quantity
+1,John,Smith,3/14/1985,Aspirin,12,red,1
+1,John,Smith,3/14/1985,Ibuprofen,27,green,2
+2,Mary,Jones,7/22/1990,Lisinopril,45,yellow,1
+2,Mary,Jones,7/22/1990,Metformin,34,blue,1
+3,David,Lee,11/5/1978,Amoxicillin,56,orange,2
+3,David,Lee,11/5/1978,Atorvastatin,63,purple,1
+4,Sarah,Brown,1/30/1995,Omeprazole,71,white,1
+4,Sarah,Brown,1/30/1995,Losartan,82,black,2
+5,James,Wilson,9/18/1982,Tylenol,89,pink,1
+5,James,Wilson,9/18/1982,Cetirizine,94,cyan,1

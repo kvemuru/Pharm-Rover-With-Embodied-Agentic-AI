@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900" font-family="Segoe UI, Arial, sans-serif">
+<defs>
+<linearGradient id="header" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f172a"/><stop offset="0.6" stop-color="#1e293b"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+<linearGradient id="grad-teal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f766e" stop-opacity="0.65"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+<linearGradient id="grad-blue" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563eb" stop-opacity="0.65"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+<linearGradient id="grad-purple" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.65"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+<linearGradient id="grad-gray" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#94a3b8" stop-opacity="0.65"/><stop offset="1" stop-color="#94a3b8"/></linearGradient>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+<marker id="arrow-teal" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#0f766e"/></marker>
+<marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker>
+<marker id="arrow-purple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#7c3aed"/></marker>
+<marker id="arrow-gray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/></marker>
+</defs>
+<rect x="0" y="0" width="1500" height="900" rx="0" fill="#f8fafc" />
+<rect x="0" y="0" width="1500" height="85" rx="0" fill="url(#header)" />
+<text x="50" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#ffffff" text-anchor="start" font-weight="700"><tspan x="50" dy="0">PHARMACY ROSA AGENT — WORKFLOW</tspan></text>
+<text x="50" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#cbd5e1" text-anchor="start" font-weight="400"><tspan x="50" dy="0">medicine_status_rosa_agent.py  ·  llama3.2 planner  ·  safety-coded tools  ·  bounded motion and vision</tspan></text>
+<rect x="60" y="105" width="1380" height="85" rx="16" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.6" filter="url(#shadow)" />
+<rect x="62" y="117" width="6" height="61" rx="3" fill="#7c3aed" />
+<rect x="86" y="125" width="190" height="45" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.4" />
+<text x="181" y="153" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#7c3aed" text-anchor="middle" font-weight="700"><tspan x="181" dy="0">llama3.2 via Ollama</tspan></text>
+<text x="305" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155" text-anchor="start" font-weight="600"><tspan x="305" dy="0">ROSA planner selects one tool at a time and reads every tool result before deciding the next step.</tspan></text>
+<text x="305" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="start" font-weight="400"><tspan x="305" dy="0">The workflow logic and safety limits live inside the tools, not in the language model.</tspan></text>
+<rect x="60" y="225" width="280" height="120" rx="14" fill="#ecfdf5" stroke="#99f6e4" stroke-width="1.6" filter="url(#shadow)" />
+<rect x="62" y="237" width="6" height="96" rx="3" fill="#0f766e" />
+<rect x="76" y="239" width="26" height="26" rx="13" fill="#0f766e" />
+<text x="89" y="257" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700"><tspan x="89" dy="0">1</tspan></text>
+<text x="78" y="283" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0f766e" text-anchor="start" font-weight="700"><tspan x="78" dy="0">verify_patient()</tspan></text>
+<text x="78" y="307" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="400"><tspan x="78" dy="0">prompt name + DOB</tspan><tspan x="78" dy="15">CSV lookup</tspan><tspan x="78" dy="15">stores patient</tspan></text>
+<rect x="380" y="225" width="280" height="120" rx="14" fill="#ecfdf5" stroke="#99f6e4" stroke-width="1.6" filter="url(#shadow)" />
+<rect x="382" y="237" width="6" height="96" rx="3" fill="#0f766e" />
+<rect x="396" y="239" width="26" height="26" rx="13" fill="#0f766e" />
+<text x="409" y="257" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700"><tspan x="409" dy="0">2</tspan></text>
+<text x="398" y="283" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0f766e" text-anchor="start" font-weight="700"><tspan x="398" dy="0">approve_shelf_visit()</tspan></text>
+<text x="398" y="307" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="400"><tspan x="398" dy="0">visitor yes/no</tspan><tspan x="398" dy="15">supervisor approval</tspan><tspan x="398" dy="15">sets mission flag</tspan></text>
+<rect x="700" y="225" width="280" height="120" rx="14" fill="#ecfdf5" stroke="#99f6e4" stroke-width="1.6" filter="url(#shadow)" />
+<rect x="702" y="237" width="6" height="96" rx="3" fill="#0f766e" />
+<rect x="716" y="239" width="26" height="26" rx="13" fill="#0f766e" />
+<text x="729" y="257" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700"><tspan x="729" dy="0">3</tspan></text>
+<text x="718" y="283" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0f766e" text-anchor="start" font-weight="700"><tspan x="718" dy="0">face_shelf_and_describe()</tspan></text>
+<text x="718" y="307" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="400"><tspan x="718" dy="0">turn 180 degrees</tspan><tspan x="718" dy="15">fresh shelf photo</tspan><tspan x="718" dy="15">vision description</tspan></text>
+<rect x="1020" y="225" width="280" height="120" rx="14" fill="#ecfdf5" stroke="#99f6e4" stroke-width="1.6" filter="url(#shadow)" />
+<rect x="1022" y="237" width="6" height="96" rx="3" fill="#0f766e" />
+<rect x="1036" y="239" width="26" height="26" rx="13" fill="#0f766e" />
+<text x="1049" y="257" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700"><tspan x="1049" dy="0">4</tspan></text>
+<text x="1038" y="283" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0f766e" text-anchor="start" font-weight="700"><tspan x="1038" dy="0">approach_shelf()</tspan></text>
+<text x="1038" y="307" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="400"><tspan x="1038" dy="0">bounded 0.30 m steps</tspan><tspan x="1038" dy="15">path_clear check</tspan><tspan x="1038" dy="15">max 2.2 m</tspan></text>
+<rect x="60" y="420" width="280" height="120" rx="14" fill="#ecfdf5" stroke="#99f6e4" stroke-width="1.6" filter="url(#shadow)" />
+<rect x="62" y="432" width="6" height="96" rx="3" fill="#0f766e" />
+<rect x="76" y="434" width="26" height="26" rx="13" fill="#0f766e" />
+<text x="89" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700"><tspan x="89" dy="0">5</tspan></text>
+<text x="78" y="478" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0f766e" text-anchor="start" font-weight="700"><tspan x="78" dy="0">check_medicine_sticker()</tspan></text>
+<text x="78" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="400"><tspan x="78" dy="0">one medicine per call</tspan><tspan x="78" dy="15">scan + brief approach</tspan><tspan x="78" dy="15">retry 1/2/3 with approval</tspan></text>
+<rect x="380" y="420" width="280" height="120" rx="14" fill="#ecfdf5" stroke="#99f6e4" stroke-width="1.6" filter="url(#shadow)" />
+<rect x="382" y="432" width="6" height="96" rx="3" fill="#0f766e" />
+<rect x="396" y="434" width="26" height="26" rx="13" fill="#0f766e" />
+<text x="409" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700"><tspan x="409" dy="0">6</tspan></text>
+<text x="398" y="478" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0f766e" text-anchor="start" font-weight="700"><tspan x="398" dy="0">repeat for each medicine</tspan></text>
+<text x="398" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="400"><tspan x="398" dy="0">planner loops over list</tspan><tspan x="398" dy="15">available / not seen</tspan><tspan x="398" dy="15">results stored</tspan></text>
+<rect x="700" y="420" width="280" height="120" rx="14" fill="#ecfdf5" stroke="#99f6e4" stroke-width="1.6" filter="url(#shadow)" />
+<rect x="702" y="432" width="6" height="96" rx="3" fill="#0f766e" />
+<rect x="716" y="434" width="26" height="26" rx="13" fill="#0f766e" />
+<text x="729" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700"><tspan x="729" dy="0">7</tspan></text>
+<text x="718" y="478" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0f766e" text-anchor="start" font-weight="700"><tspan x="718" dy="0">return_to_counter()</tspan></text>
+<text x="718" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="400"><tspan x="718" dy="0">bounded return</tspan><tspan x="718" dy="15">EKF feedback</tspan><tspan x="718" dy="15">stop at origin</tspan></text>
+<rect x="1020" y="420" width="280" height="120" rx="14" fill="#ecfdf5" stroke="#99f6e4" stroke-width="1.6" filter="url(#shadow)" />
+<rect x="1022" y="432" width="6" height="96" rx="3" fill="#0f766e" />
+<rect x="1036" y="434" width="26" height="26" rx="13" fill="#0f766e" />
+<text x="1049" y="452" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700"><tspan x="1049" dy="0">8</tspan></text>
+<text x="1038" y="478" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0f766e" text-anchor="start" font-weight="700"><tspan x="1038" dy="0">report_shelf_status()</tspan></text>
+<text x="1038" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569" text-anchor="start" font-weight="400"><tspan x="1038" dy="0">print final report</tspan><tspan x="1038" dy="15">per-medicine status</tspan><tspan x="1038" dy="15">clear approval</tspan></text>
+<path d="M200,190 L200,225" fill="none" stroke="url(#grad-purple)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-purple)"/>
+<rect x="219.66" y="196.75" width="80.68" height="22.5" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"  opacity="0.96"/>
+<text x="260" y="208.25" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="600"><tspan x="260" dy="0">select tool</tspan></text>
+<path d="M340,285 L380,285" fill="none" stroke="url(#grad-teal)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<path d="M660,285 L700,285" fill="none" stroke="url(#grad-teal)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<path d="M980,285 L1020,285" fill="none" stroke="url(#grad-teal)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<path d="M1160,345 L1160,385 L200,385 L200,420" fill="none" stroke="url(#grad-teal)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<rect x="624.96" y="360.75" width="110.08000000000001" height="22.5" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"  opacity="0.96"/>
+<text x="680" y="372.25" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="600"><tspan x="680" dy="0">approved mission</tspan></text>
+<path d="M340,480 L380,480" fill="none" stroke="url(#grad-teal)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<path d="M660,480 L700,480" fill="none" stroke="url(#grad-teal)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<path d="M980,480 L1020,480" fill="none" stroke="url(#grad-teal)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-teal)"/>
+<path d="M1160,420 L1440,420 L1440,190" fill="none" stroke="url(#grad-purple)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow-purple)"/>
+<rect x="1229.68" y="293.75" width="180.64000000000001" height="22.5" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"  opacity="0.96"/>
+<text x="1320" y="305.25" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="600"><tspan x="1320" dy="0">tool results → next decision</tspan></text>
+<rect x="60" y="590" width="420" height="220" rx="16" fill="#ecfdf5" stroke="#99f6e4" stroke-width="1.5" filter="url(#shadow)" />
+<rect x="60" y="590" width="420" height="7" rx="3" fill="#0f766e" />
+<text x="84" y="620" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#0f766e" text-anchor="start" font-weight="700"><tspan x="84" dy="0">DATA AND MEMORY</tspan></text>
+<rect x="88" y="650" width="170" height="65" rx="10" fill="#ffffff" stroke="#99f6e4" stroke-width="1.3" filter="url(#shadow)" />
+<text x="100" y="675" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#0f766e" text-anchor="start" font-weight="700"><tspan x="100" dy="0">patients_medicines.csv</tspan></text>
+<text x="100" y="694" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start" font-weight="400"><tspan x="100" dy="0">name · DOB · stickers</tspan></text>
+<rect x="282" y="650" width="170" height="65" rx="10" fill="#ffffff" stroke="#99f6e4" stroke-width="1.3" filter="url(#shadow)" />
+<text x="294" y="675" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#0f766e" text-anchor="start" font-weight="700"><tspan x="294" dy="0">mission state</tspan></text>
+<text x="294" y="694" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start" font-weight="400"><tspan x="294" dy="0">patient · results · approval</tspan></text>
+<rect x="88" y="735" width="364" height="55" rx="10" fill="#ffffff" stroke="#99f6e4" stroke-width="1.3" filter="url(#shadow)" />
+<text x="100" y="760" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#0f766e" text-anchor="start" font-weight="700"><tspan x="100" dy="0">medicine_status.py helpers</tspan></text>
+<text x="100" y="779" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start" font-weight="400"><tspan x="100" dy="0">search · approach · return · report</tspan></text>
+<rect x="510" y="590" width="440" height="220" rx="16" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#shadow)" />
+<rect x="510" y="590" width="440" height="7" rx="3" fill="#2563eb" />
+<text x="534" y="620" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#2563eb" text-anchor="start" font-weight="700"><tspan x="534" dy="0">MOTION PATH</tspan></text>
+<rect x="538" y="650" width="130" height="65" rx="10" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3" filter="url(#shadow)" />
+<text x="550" y="675" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#2563eb" text-anchor="start" font-weight="700"><tspan x="550" dy="0">odom_tools</tspan></text>
+<text x="550" y="694" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start" font-weight="400"><tspan x="550" dy="0">Mover</tspan></text>
+<rect x="692" y="650" width="130" height="65" rx="10" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3" filter="url(#shadow)" />
+<text x="704" y="675" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#2563eb" text-anchor="start" font-weight="700"><tspan x="704" dy="0">EKF</tspan></text>
+<text x="704" y="694" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start" font-weight="400"><tspan x="704" dy="0">wheels + IMU</tspan></text>
+<rect x="846" y="650" width="76" height="65" rx="10" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3" filter="url(#shadow)" />
+<text x="858" y="675" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#2563eb" text-anchor="start" font-weight="700"><tspan x="858" dy="0">Pico</tspan></text>
+<text x="858" y="694" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start" font-weight="400"><tspan x="858" dy="0">motors</tspan></text>
+<path d="M668,682 L692,682" fill="none" stroke="url(#grad-blue)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<path d="M822,682 L846,682" fill="none" stroke="url(#grad-blue)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+<rect x="538" y="735" width="384" height="55" rx="10" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3" filter="url(#shadow)" />
+<text x="550" y="760" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#2563eb" text-anchor="start" font-weight="700"><tspan x="550" dy="0">/odometry/filtered feedback</tspan></text>
+<text x="550" y="779" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start" font-weight="400"><tspan x="550" dy="0">bounded turns, straight steps, and return</tspan></text>
+<rect x="980" y="590" width="460" height="220" rx="16" fill="#faf5ff" stroke="#c4b5fd" stroke-width="1.5" filter="url(#shadow)" />
+<rect x="980" y="590" width="460" height="7" rx="3" fill="#7c3aed" />
+<text x="1004" y="620" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="700"><tspan x="1004" dy="0">VISION PATH</tspan></text>
+<rect x="1008" y="650" width="130" height="65" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.3" filter="url(#shadow)" />
+<text x="1020" y="675" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#7c3aed" text-anchor="start" font-weight="700"><tspan x="1020" dy="0">ESP32-CAM</tspan></text>
+<text x="1020" y="694" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start" font-weight="400"><tspan x="1020" dy="0">JPEG /capture</tspan></text>
+<rect x="1162" y="650" width="130" height="65" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.3" filter="url(#shadow)" />
+<text x="1174" y="675" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#7c3aed" text-anchor="start" font-weight="700"><tspan x="1174" dy="0">vision_node</tspan></text>
+<text x="1174" y="694" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start" font-weight="400"><tspan x="1174" dy="0">+ gemma4</tspan></text>
+<rect x="1316" y="650" width="96" height="65" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.3" filter="url(#shadow)" />
+<text x="1328" y="675" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#7c3aed" text-anchor="start" font-weight="700"><tspan x="1328" dy="0">answer</tspan></text>
+<text x="1328" y="694" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start" font-weight="400"><tspan x="1328" dy="0">JSON</tspan></text>
+<path d="M1138,682 L1162,682" fill="none" stroke="url(#grad-purple)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-purple)"/>
+<path d="M1292,682 L1316,682" fill="none" stroke="url(#grad-purple)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow-purple)"/>
+<rect x="1008" y="735" width="404" height="55" rx="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.3" filter="url(#shadow)" />
+<text x="1020" y="760" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#7c3aed" text-anchor="start" font-weight="700"><tspan x="1020" dy="0">vision_tools</tspan></text>
+<text x="1020" y="779" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569" text-anchor="start" font-weight="400"><tspan x="1020" dy="0">ask(target) → /vision/result</tspan></text>
+<path d="M270,590 L270,560 L520,560 L520,345" fill="none" stroke="url(#grad-teal)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow-teal)"/>
+<rect x="359.65999999999997" y="536.75" width="80.68" height="22.5" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"  opacity="0.96"/>
+<text x="400" y="548.25" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="600"><tspan x="400" dy="0">CSV + state</tspan></text>
+<path d="M730,590 L730,560 L1160,560 L1160,345" fill="none" stroke="url(#grad-blue)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow-blue)"/>
+<rect x="909.66" y="536.75" width="80.68" height="22.5" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"  opacity="0.96"/>
+<text x="950" y="548.25" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="600"><tspan x="950" dy="0">motion path</tspan></text>
+<path d="M1210,590 L1210,560 L840,560 L840,345" fill="none" stroke="url(#grad-purple)" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#arrow-purple)"/>
+<rect x="979.66" y="536.75" width="80.68" height="22.5" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"  opacity="0.96"/>
+<text x="1020" y="548.25" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#1e293b" text-anchor="middle" font-weight="600"><tspan x="1020" dy="0">vision path</tspan></text>
+<rect x="60" y="838" width="1380" height="42" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#shadow)" />
+<text x="82" y="864" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="start" font-weight="400"><tspan x="82" dy="0">Safety gates: no motion before approval · 4 scan steps of 30° · 0.8 m confirmation approach · 3 attempts with human retry · return capped at 3 m</tspan></text>
+</svg>
