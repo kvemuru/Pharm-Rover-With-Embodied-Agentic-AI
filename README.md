@@ -99,7 +99,7 @@ fused estimate reports the requested displacement or angle.
 
 ---
 
-## Vision package
+## Vision package tools
 
 The `vision/` folder contains the perception pipeline and the mission scripts
 used in the experiments. All mission scripts accept `--db` and call the same
